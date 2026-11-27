@@ -25,7 +25,7 @@ Bash script `daily-dog.sh` selects a dog breed at random and displays informatio
 Some future steps: 
 
 - [ ] Run every morning using cron. 
-- [ ] Send users notifications using ntfy.js
+- [ ] Send users notifications using ntfy.sh
 - [ ] Track shown breeds using a text file so repeats are avoided for as long as possible. 
 
 
