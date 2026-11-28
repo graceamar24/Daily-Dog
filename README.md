@@ -37,8 +37,8 @@ Note: make sure that jq and curl are in cron's default path /usr/bin/ and make s
 
 Some future steps: 
 
-- [ ] Run every morning using cron. 
-- [ ] Send users notifications using ntfy.sh
+- [x] Run every morning using cron. 
+- [x] Send users notifications using ntfy.sh
 - [ ] Track shown breeds using a text file so repeats are avoided for as long as possible. 
 
 
