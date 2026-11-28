@@ -11,9 +11,22 @@ Bash script `daily-dog.sh` selects a dog breed at random and displays informatio
 
 1. Script uses `curl` to call [The Dog API](https://docs.thedogapi.com/docs/intro). 
 2. Script uses `jq` to extract image and fun fact for a random dog breed. 
-2. Returns information in a readable manner to the terminal. 
+3. Returns information in a readable manner to the terminal. 
 
 ![System diagram](system-diagram.png)
+
+## Set Up Cron Job
+
+I want my Bash script to run every morning so that users who are subscribed to the ntfy topic are notified every morning. 
+Here is how you can set this up on your local machine. 
+
+1. Open the directory where daily-dog.sh is stored
+2. Run `crontab -e` to edit 
+3. Insert `0 10 * * * cd /[your path to the directory]/Daily-Dog ; ./daily-dog.sh >> logs/cronlog` 
+4. Save and exit
+5. Logs are stored in cronlog in the logs folder. 
+
+Note: make sure that jq and curl are in cron's default path /usr/bin/ and make sure your computer is not asleep when the cron job is scheduled. 
 
 ## Tech Stack
 
